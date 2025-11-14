@@ -1,0 +1,25 @@
+data:
+  bonn_root: "/content/bonndataset"   # Z/O/N/F/S zip'lerinin olduğu klasör
+training:
+  epochs: 300
+  batch_size: 50
+  learning_rate: 0.001
+  l2_weight_decay: 0.03
+  dropout: 0.4
+  seed: 42
+  device: "cuda"
+  verbose_every: 0
+  log_every_epoch: true
+features:
+  pca_components_per_channel: 1
+cv:
+  n_splits: 10
+  shuffle: true
+  random_state: 42
+output:
+  results_dir: "/content/results"
+  save_roc_plots: true
+  save_confusion_matrices: true
+  save_training_logs: true
+  save_training_curves: true
+  save_feature_visualizations: false
